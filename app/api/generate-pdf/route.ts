@@ -4,7 +4,7 @@ import {createPDF} from './pdf-generator'
 export async function GET() {
   try {
     const pdfBuffer = await createPDF()
-    return new NextResponse(pdfBuffer, {
+    return new NextResponse(pdfBuffer as unknown as BodyInit, {
       headers: {
         'Content-Type': 'application/pdf',
         'Content-Disposition': 'attachment; filename=hermes_report.pdf',

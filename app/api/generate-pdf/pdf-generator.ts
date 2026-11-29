@@ -28,7 +28,7 @@ export async function createPDF(): Promise<Buffer> {
     doc.moveDown(0.5)
     doc.fontSize(7).font('Helvetica')
     doc.text('Build: PASS (TypeScript + Next.js)', { align: 'right' })
-    doc.text('--- Report ---', { align: 'center', opacity: 0.5 }, { y: -200 })
+    doc.text('--- Report ---', { align: 'center' })
 
     doc.end()
     doc.on('data', chunk => buffers.push(chunk))
