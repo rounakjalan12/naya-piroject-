@@ -1,6 +1,8 @@
 import {NextResponse} from 'next/server'
 import {createPDF} from './pdf-generator'
 
+export const dynamic = 'force-dynamic'
+
 export async function GET() {
   try {
     const pdfBuffer = await createPDF()
