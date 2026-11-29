@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-export const metaMetadata = {
+export const metadata: Metadata = {
   title: "Hermes Integration Test",
   description: "Integration test application for Hermes ecosystem",
 };
